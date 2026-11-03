@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "file": "2026-10-02-vr-sbs-mobile-fixes.md",
+      "title": "FlipFlip+ Mobile — VR/SBS & Tutorial/Caption Fixes (10/02/2026)",
+      "date": "2026-10-02",
+      "excerpt": "SBS/side-by-side VR mode with canvas compositor, mobile tutorial fixes, caption script loading fixes, and native SBS markers."
+    },
+    {
       "file": "2026-09-22-fixes-report.md",
       "title": "FlipFlip — Reported Issues Fixed (09/22/2026)",
       "date": "2026-09-22",
